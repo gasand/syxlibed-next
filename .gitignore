@@ -1,0 +1,13 @@
+# Build output
+bin/
+obj/
+TestResults/
+
+# Visual Studio and Rider
+.vs/
+.idea/
+*.user
+*.suo
+
+# Publish profiles are personal
+Properties/PublishProfiles/

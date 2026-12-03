@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>SyxLibEd.Next</RootNamespace>
+    <AssemblyTitle>SyxLibEd.Next</AssemblyTitle>
+    <Version>0.1.0</Version>
+    <ApplicationIcon>Assets\SyxLibEd.Next.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="NAudio.Midi" Version="2.2.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="appsettings.json" CopyToOutputDirectory="PreserveNewest" />
+    <!-- The same icon as the executable, embedded for the window (MainForm.Layout.cs). Regenerate it with tools\icon\generate_app_icon.py. -->
+    <EmbeddedResource Include="Assets\SyxLibEd.Next.ico" LogicalName="SyxLibEd.Next.ico" />
+  </ItemGroup>
+
+</Project>
