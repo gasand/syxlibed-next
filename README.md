@@ -90,7 +90,9 @@ Settings are read from `appsettings.json` next to the executable (the build copi
 - `SiteAddress`: the SysexDB site the app talks to.
 - `ClientId`: the `client_id` the SysexDB staff registered for this app. It is sent in the
   `SysexDB-Client-Id` header on calls without a user and used for the OAuth device flow.
-  There is no client secret: this is a public client.
+  There is no client secret: this is a public client. `syxlibed-next` belongs to this program:
+  an app of your own needs its own `client_id`; how to ask for one is explained in
+  [Getting a client_id](https://github.com/gasand/sysexdb-api-spec#getting-a-client_id).
 - `DelayBetweenMessagesInMilliseconds`: the starting value of the delay between messages when
   sending; it can be changed in the window.
 
